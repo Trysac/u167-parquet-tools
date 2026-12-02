@@ -36,7 +36,7 @@ for issue in issues:
 - `convert(path, out_path, *, max_rows=1000000) -> int`: Bounded conversion to CSV or JSONL. Raises `ParquetToolError` (code `unsupported_format`) for invalid output extensions or `unsupported_type` for complex types.
 - `from_csv(csv_path, parquet_path, schema, *, max_rows=1000000) -> int`: Imports CSV to Parquet using a specific schema map. Raises `ParquetToolError` (code `invalid_value`, `too_many_rows`) for schema or row errors.
 
-## Why not <best-known alternative>?
+## Why not an existing alternative?
 Unlike ad-hoc scripts or one-line `pyarrow` calls, `parquet-tools` provides a small, typed, and consistent API designed specifically for pipeline integration, with built-in memory bounds (`max_rows`, `max_file_bytes`) to prevent production OOM failures.
 
 ## Security
